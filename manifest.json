@@ -2,12 +2,12 @@
     "version": 1309,
     "last_updated": "2026-08-03",
     "prices_file": {
-        "version": 60,
+        "version": 61,
         "filename": "card_prices.json.gz",
         "size_bytes": 155000
     },
     "rates_file": {
-        "version": 7,
+        "version": 8,
         "filename": "rates.json"
     },
     "content_packs" : [
