@@ -1,2406 +1,2406 @@
 {
     "USD": [
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "AAVE",
-            "rate": 0.011559
+            "rate": 0.01046
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ADA",
-            "rate": 8.5052
+            "rate": 7.6674
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "AED",
             "rate": 3.6725
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "AFN",
-            "rate": 66.924
+            "rate": 67.193
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ALGO",
-            "rate": 11.0506
+            "rate": 9.1978
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "ALL",
-            "rate": 83.2
+            "rate": 83.73
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "AMD",
-            "rate": 359.37
+            "rate": 356.97
         },
         {
-            "date": "2026-12-11",
+            "date": "2026-12-23",
             "base": "USD",
             "quote": "ANG",
             "rate": 1.79
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "AOA",
-            "rate": 920.58
+            "rate": 918.09
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "APT",
-            "rate": 3.1298
+            "rate": 2.8337
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ARB",
-            "rate": 10.442
+            "rate": 9.2542
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "ARS",
-            "rate": 1629.08
+            "rate": 1628.91
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ATOM",
-            "rate": 1.0644
+            "rate": 1.042
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "AUD",
-            "rate": 1.5449
+            "rate": 1.5363
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "AVAX",
-            "rate": 0.18026
+            "rate": 0.16869
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "AWG",
-            "rate": 1.7922
+            "rate": 1.7911
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "AXS",
-            "rate": 2.0526
+            "rate": 1.8416
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "AZN",
-            "rate": 1.7006
+            "rate": 1.7001
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "BAM",
-            "rate": 1.8187
+            "rate": 1.8294
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "BBD",
             "rate": 2.0
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "BCH",
-            "rate": 0.0054323
+            "rate": 0.0053883
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "BDT",
-            "rate": 124.78
+            "rate": 125.0
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "BHD",
             "rate": 0.376
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "BIF",
-            "rate": 3017.09
+            "rate": 3015.85
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "BMD",
             "rate": 1.0
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "BND",
-            "rate": 1.299
+            "rate": 1.2997
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "BOB",
-            "rate": 11.9349
+            "rate": 11.6771
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "BRL",
-            "rate": 5.7688
+            "rate": 5.6532
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "BSD",
-            "rate": 1.0107
+            "rate": 1.0084
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "BTC",
-            "rate": 2.1485e-05
+            "rate": 2.0299e-05
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "BTN",
-            "rate": 92.05
+            "rate": 92.77
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "BWP",
-            "rate": 14.093
+            "rate": 14.2128
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "BYN",
-            "rate": 3.0355
+            "rate": 3.009
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "BZD",
             "rate": 2.0
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "CAD",
-            "rate": 1.4414
+            "rate": 1.4356
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "CDF",
-            "rate": 2283.49
+            "rate": 2284.89
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "CHF",
-            "rate": 0.86592
+            "rate": 0.86478
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "CHZ",
-            "rate": 154.66
+            "rate": 149.48
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "CLP",
-            "rate": 1030.99
+            "rate": 1015.01
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "CMD",
             "rate": 1.0
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "CNH",
-            "rate": 6.6918
+            "rate": 6.6956
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "CNY",
-            "rate": 6.6879
+            "rate": 6.6872
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "COP",
-            "rate": 3507.16
+            "rate": 3408.53
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "CRC",
-            "rate": 442.92
+            "rate": 445.29
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "CRV",
-            "rate": 8.586
+            "rate": 7.225
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "CUP",
             "rate": 24.0
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "CVE",
-            "rate": 102.53
+            "rate": 103.14
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "CZK",
-            "rate": 22.789
+            "rate": 22.892
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "DJF",
-            "rate": 177.6
+            "rate": 177.57
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "DKK",
-            "rate": 6.9511
+            "rate": 6.994
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "DOP",
-            "rate": 62.558
+            "rate": 61.225
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "DOT",
-            "rate": 1.8625
+            "rate": 1.7896
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "DZD",
-            "rate": 139.04
+            "rate": 140.31
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "EGP",
-            "rate": 54.255
+            "rate": 53.887
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ENA",
-            "rate": 10.1301
+            "rate": 7.6979
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "ERN",
-            "rate": 15.2324
+            "rate": 15.1799
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "ETB",
-            "rate": 161.93
+            "rate": 161.61
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ETC",
-            "rate": 0.21843
+            "rate": 0.20024
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ETH",
-            "rate": 0.00069889
+            "rate": 0.00063446
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "EUR",
-            "rate": 0.92989
+            "rate": 0.93534
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "FIL",
-            "rate": 2.6397
+            "rate": 2.243
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "FJD",
-            "rate": 2.3235
+            "rate": 2.3231
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "FKP",
-            "rate": 0.77648
+            "rate": 0.78252
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "GBP",
-            "rate": 0.77648
+            "rate": 0.78216
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "GEL",
-            "rate": 2.5878
+            "rate": 2.5843
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "GGP",
-            "rate": 0.77648
+            "rate": 0.78216
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "GHS",
-            "rate": 11.8431
+            "rate": 11.9245
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "GIP",
-            "rate": 0.78767
+            "rate": 0.79178
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "GMD",
-            "rate": 73.142
+            "rate": 73.807
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "GNF",
-            "rate": 8900
+            "rate": 8973
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "GTQ",
-            "rate": 7.6653
+            "rate": 7.6557
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "GYD",
-            "rate": 211.26
+            "rate": 210.99
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "HBAR",
-            "rate": 21.892
+            "rate": 21.127
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "HKD",
-            "rate": 7.8387
+            "rate": 7.8435
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "HNL",
-            "rate": 26.913
+            "rate": 26.855
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "HTG",
-            "rate": 131.16
+            "rate": 131.15
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "HUF",
-            "rate": 342.58
+            "rate": 342.6
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ICP",
-            "rate": 0.70959
+            "rate": 0.67867
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "IDR",
-            "rate": 18417
+            "rate": 18427
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "ILS",
-            "rate": 3.3379
+            "rate": 3.3067
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "IMP",
-            "rate": 0.77648
+            "rate": 0.78216
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "INR",
-            "rate": 92.05
+            "rate": 92.78
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "IQD",
-            "rate": 1516.2
+            "rate": 1514.34
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "IRR",
-            "rate": 2017932
+            "rate": 2033983
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "ISK",
-            "rate": 127.23
+            "rate": 127.08
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "JEP",
-            "rate": 0.77648
+            "rate": 0.78216
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "JMD",
-            "rate": 158.47
+            "rate": 157.92
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "JOD",
             "rate": 0.709
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "JPY",
-            "rate": 161.85
+            "rate": 161.95
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "KES",
-            "rate": 130.11
+            "rate": 129.98
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "KGS",
-            "rate": 87.5
+            "rate": 87.48
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "KHR",
-            "rate": 4077.7
+            "rate": 4079.83
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "KMF",
-            "rate": 458.61
+            "rate": 460.97
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "KPW",
-            "rate": 130.01
+            "rate": 130.0
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "KRW",
-            "rate": 1331.02
+            "rate": 1336.84
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "KWD",
-            "rate": 0.31137
+            "rate": 0.31118
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "KYD",
-            "rate": 0.83719
+            "rate": 0.8372
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "KZT",
-            "rate": 470.24
+            "rate": 459.0
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "LAK",
-            "rate": 22473
+            "rate": 22464
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "LBP",
-            "rate": 89700
+            "rate": 89747
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "LINK",
-            "rate": 0.14545
+            "rate": 0.12595
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "LKR",
-            "rate": 332.52
+            "rate": 333.17
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "LRD",
-            "rate": 161.89
+            "rate": 161.16
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "LSL",
-            "rate": 17.6003
+            "rate": 17.7623
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "LTC",
-            "rate": 0.025295
+            "rate": 0.023637
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "LYD",
-            "rate": 6.5138
+            "rate": 6.5388
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MAD",
-            "rate": 10.2476
+            "rate": 10.317
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "MANA",
-            "rate": 20.985
+            "rate": 21.362
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MDL",
-            "rate": 18.6293
+            "rate": 18.7692
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MGA",
-            "rate": 4608.95
+            "rate": 4624.97
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MKD",
-            "rate": 57.188
+            "rate": 57.633
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MMK",
-            "rate": 2098.78
+            "rate": 2099.9
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MNT",
-            "rate": 3616.81
+            "rate": 3623.14
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "MOP",
-            "rate": 8.0739
+            "rate": 8.0786
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "MRU",
-            "rate": 40.817
+            "rate": 40.906
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MUR",
-            "rate": 46.97
+            "rate": 47.479
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "MVR",
-            "rate": 15.4069
+            "rate": 15.441
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "MWK",
-            "rate": 1734.44
+            "rate": 1733.57
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MXN",
-            "rate": 19.8451
+            "rate": 19.9345
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "MYR",
-            "rate": 4.1755
+            "rate": 4.161
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "MZN",
-            "rate": 63.696
+            "rate": 63.73
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "NAD",
-            "rate": 17.5757
+            "rate": 17.7738
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "NEAR",
-            "rate": 0.43687
+            "rate": 0.44299
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "NGN",
-            "rate": 1393.08
+            "rate": 1402.67
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "NIO",
             "rate": 36.624
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "NOK",
-            "rate": 10.0383
+            "rate": 9.9508
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "NPR",
-            "rate": 147.54
+            "rate": 148.61
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "NZD",
-            "rate": 1.8642
+            "rate": 1.857
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "OMR",
             "rate": 0.3845
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ONDO",
-            "rate": 4.929
+            "rate": 6.2764
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "PAB",
-            "rate": 1.0014
+            "rate": 1.0
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "PEN",
-            "rate": 3.4743
+            "rate": 3.4891
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "PGK",
-            "rate": 4.5438
+            "rate": 4.5294
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "PHP",
-            "rate": 64.116
+            "rate": 64.152
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "PKR",
-            "rate": 277.08
+            "rate": 276.95
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "PLN",
-            "rate": 4.1538
+            "rate": 4.1435
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "POL",
-            "rate": 17.1933
+            "rate": 17.493
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "PYG",
-            "rate": 6351
+            "rate": 6186
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "QAR",
             "rate": 3.64
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "RON",
-            "rate": 4.9763
+            "rate": 5.0038
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "RSD",
-            "rate": 109.55
+            "rate": 110.18
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "RUB",
-            "rate": 83.06
+            "rate": 82.2
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "RWF",
-            "rate": 1475.88
+            "rate": 1479.18
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "SAR",
             "rate": 3.75
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "SBD",
-            "rate": 8.1715
+            "rate": 8.2012
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "SCR",
-            "rate": 14.5359
+            "rate": 14.5532
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "SDG",
-            "rate": 600.78
+            "rate": 600.22
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "SEK",
-            "rate": 10.5174
+            "rate": 10.5076
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "SGD",
-            "rate": 1.299
+            "rate": 1.2997
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "SHP",
-            "rate": 0.77648
+            "rate": 0.78252
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "SLE",
-            "rate": 23.784
+            "rate": 23.519
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "SNX",
-            "rate": 9.2956
+            "rate": 8.5378
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "SOL",
-            "rate": 0.017716
+            "rate": 0.016414
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "SOS",
-            "rate": 571.49
+            "rate": 570.76
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "SRD",
-            "rate": 37.549
+            "rate": 37.34
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "SSP",
-            "rate": 6069
+            "rate": 6055
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "STN",
-            "rate": 22.782
+            "rate": 22.923
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "SUI",
-            "rate": 1.8133
+            "rate": 1.7019
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "SVC",
-            "rate": 8.7587
+            "rate": 8.7366
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "SYP",
-            "rate": 122.16
+            "rate": 122.08
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "SZL",
-            "rate": 17.596
+            "rate": 17.7655
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "THB",
-            "rate": 34.012
+            "rate": 34.001
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "TJS",
-            "rate": 9.2704
+            "rate": 9.2516
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "TMT",
             "rate": 3.5
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "TND",
-            "rate": 3.096
+            "rate": 3.1114
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "TOP",
-            "rate": 2.4618
+            "rate": 2.4645
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "TRY",
-            "rate": 51.231
+            "rate": 51.571
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "TTD",
-            "rate": 6.7506
+            "rate": 6.7646
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "TWD",
-            "rate": 33.089
+            "rate": 33.067
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "TZS",
-            "rate": 2692.53
+            "rate": 2799.24
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "UAH",
-            "rate": 45.335
+            "rate": 44.971
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "UGX",
-            "rate": 4337.38
+            "rate": 4331.79
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "UNI",
-            "rate": 0.26394
+            "rate": 0.22364
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "USD",
             "rate": 1.0
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "USDC",
             "rate": 1.0002
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "USDT",
-            "rate": 1.0009
+            "rate": 1.0007
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "UYU",
-            "rate": 41.56
+            "rate": 41.373
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "UZS",
-            "rate": 12162
+            "rate": 12074
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "VES",
-            "rate": 937.68
+            "rate": 946.98
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "VND",
-            "rate": 26047
+            "rate": 26026
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "VUV",
-            "rate": 122.14
+            "rate": 122.48
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "WST",
-            "rate": 2.8316
+            "rate": 2.8335
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "XAF",
-            "rate": 609.97
+            "rate": 613.55
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "XAG",
-            "rate": 0.023292
+            "rate": 0.023883
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "XAU",
-            "rate": 0.00027088
+            "rate": 0.00027641
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "XCD",
-            "rate": 2.7338
+            "rate": 2.7248
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "XCG",
-            "rate": 1.8015
+            "rate": 1.8022
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "XDR",
-            "rate": 0.75026
+            "rate": 0.7529
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "XLM",
-            "rate": 8.4069
+            "rate": 8.425
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "XOF",
-            "rate": 609.97
+            "rate": 613.55
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "XPD",
-            "rate": 0.0011041
+            "rate": 0.001073
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "XPF",
-            "rate": 111.21
+            "rate": 111.65
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "XPT",
-            "rate": 0.00076557
+            "rate": 0.00073147
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "XRP",
-            "rate": 1.3086
+            "rate": 1.2388
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "XTZ",
-            "rate": 5.6975
+            "rate": 5.1524
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "YER",
-            "rate": 236.55
+            "rate": 236.39
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "USD",
             "quote": "ZAR",
-            "rate": 17.5609
+            "rate": 17.7407
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ZEC",
-            "rate": 0.0015885
+            "rate": 0.0012296
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "USD",
             "quote": "ZMW",
-            "rate": 21.672
+            "rate": 22.664
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "USD",
             "quote": "ZWG",
-            "rate": 26.487
+            "rate": 26.613
         }
     ],
     "EUR": [
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "AAVE",
-            "rate": 0.012431
+            "rate": 0.011183
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ADA",
-            "rate": 9.1465
+            "rate": 8.1974
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "AED",
-            "rate": 3.9494
+            "rate": 3.9264
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "AFN",
-            "rate": 71.97
+            "rate": 71.837
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ALGO",
-            "rate": 11.8837
+            "rate": 9.8336
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "ALL",
-            "rate": 89.47
+            "rate": 89.52
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "AMD",
-            "rate": 386.46
+            "rate": 381.64
         },
         {
-            "date": "2026-12-11",
+            "date": "2026-12-23",
             "base": "EUR",
             "quote": "ANG",
-            "rate": 1.925
+            "rate": 1.9137
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "AOA",
-            "rate": 989.99
+            "rate": 981.55
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "APT",
-            "rate": 3.3657
+            "rate": 3.0295
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ARB",
-            "rate": 11.2293
+            "rate": 9.8939
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "ARS",
-            "rate": 1751.91
+            "rate": 1741.51
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ATOM",
-            "rate": 1.1447
+            "rate": 1.114
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "AUD",
-            "rate": 1.6614
+            "rate": 1.6425
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "AVAX",
-            "rate": 0.19385
+            "rate": 0.18035
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "AWG",
-            "rate": 1.9273
+            "rate": 1.9149
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "AXS",
-            "rate": 2.2074
+            "rate": 1.9689
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "AZN",
-            "rate": 1.8288
+            "rate": 1.8176
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "BAM",
             "rate": 1.9558
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "BBD",
-            "rate": 2.1508
+            "rate": 2.1382
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "BCH",
-            "rate": 0.0058419
+            "rate": 0.0057607
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "BDT",
-            "rate": 134.19
+            "rate": 133.64
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "BHD",
-            "rate": 0.40435
+            "rate": 0.40199
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "BIF",
-            "rate": 3244.57
+            "rate": 3224.32
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "BMD",
-            "rate": 1.0754
+            "rate": 1.0691
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "BND",
-            "rate": 1.3969
+            "rate": 1.3895
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "BOB",
-            "rate": 12.8348
+            "rate": 12.4842
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "BRL",
-            "rate": 6.2037
+            "rate": 6.044
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "BSD",
-            "rate": 1.0869
+            "rate": 1.0781
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "BTC",
-            "rate": 2.3104e-05
+            "rate": 2.1702e-05
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "BTN",
-            "rate": 98.99
+            "rate": 99.18
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "BWP",
-            "rate": 15.1555
+            "rate": 15.1953
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "BYN",
-            "rate": 3.2644
+            "rate": 3.217
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "BZD",
-            "rate": 2.1508
+            "rate": 2.1382
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "CAD",
-            "rate": 1.5501
+            "rate": 1.5348
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "CDF",
-            "rate": 2455.66
+            "rate": 2442.83
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "CHF",
-            "rate": 0.9312
+            "rate": 0.92456
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "CHZ",
-            "rate": 166.32
+            "rate": 159.82
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "CLP",
-            "rate": 1108.72
+            "rate": 1085.17
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "CMD",
-            "rate": 1.0754
+            "rate": 1.0691
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "CNH",
-            "rate": 7.1964
+            "rate": 7.1584
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "CNY",
-            "rate": 7.1922
+            "rate": 7.1494
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "COP",
-            "rate": 3771.58
+            "rate": 3644.14
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "CRC",
-            "rate": 476.31
+            "rate": 476.07
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "CRV",
-            "rate": 9.2334
+            "rate": 7.7244
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "CUP",
-            "rate": 25.809
+            "rate": 25.659
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "CVE",
-            "rate": 110.26
+            "rate": 110.27
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "CZK",
-            "rate": 24.508
+            "rate": 24.474
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "DJF",
-            "rate": 190.99
+            "rate": 189.84
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "DKK",
-            "rate": 7.4751
+            "rate": 7.4775
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "DOP",
-            "rate": 67.275
+            "rate": 65.458
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "DOT",
-            "rate": 2.003
+            "rate": 1.9133
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "DZD",
-            "rate": 149.53
+            "rate": 150.01
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "EGP",
-            "rate": 58.346
+            "rate": 57.612
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ENA",
-            "rate": 10.8938
+            "rate": 8.2301
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "ERN",
-            "rate": 16.3808
+            "rate": 16.2292
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "ETB",
-            "rate": 174.13
+            "rate": 172.79
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ETC",
-            "rate": 0.23489
+            "rate": 0.21408
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ETH",
-            "rate": 0.00075158
+            "rate": 0.00067832
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "EUR",
             "rate": 1.0
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "FIL",
-            "rate": 2.8387
+            "rate": 2.398
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "FJD",
-            "rate": 2.4987
+            "rate": 2.4837
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "FKP",
-            "rate": 0.83502
+            "rate": 0.83661
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "GBP",
-            "rate": 0.83502
+            "rate": 0.83623
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "GEL",
-            "rate": 2.7829
+            "rate": 2.763
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "GGP",
-            "rate": 0.83502
+            "rate": 0.83623
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "GHS",
-            "rate": 12.736
+            "rate": 12.7488
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "GIP",
-            "rate": 0.84706
+            "rate": 0.84651
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "GMD",
-            "rate": 78.656
+            "rate": 78.909
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "GNF",
-            "rate": 9571
+            "rate": 9593
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "GTQ",
-            "rate": 8.2432
+            "rate": 8.1849
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "GYD",
-            "rate": 227.19
+            "rate": 225.57
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "HBAR",
-            "rate": 23.543
+            "rate": 22.588
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "HKD",
-            "rate": 8.4297
+            "rate": 8.3857
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "HNL",
-            "rate": 28.942
+            "rate": 28.711
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "HTG",
-            "rate": 141.05
+            "rate": 140.22
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "HUF",
-            "rate": 368.41
+            "rate": 366.28
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ICP",
-            "rate": 0.76309
+            "rate": 0.72558
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "IDR",
-            "rate": 19805
+            "rate": 19701
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "ILS",
-            "rate": 3.5896
+            "rate": 3.5353
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "IMP",
-            "rate": 0.83502
+            "rate": 0.83623
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "INR",
-            "rate": 98.99
+            "rate": 99.2
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "IQD",
-            "rate": 1630.52
+            "rate": 1619.02
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "IRR",
-            "rate": 2170076
+            "rate": 2174581
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "ISK",
-            "rate": 136.82
+            "rate": 135.86
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "JEP",
-            "rate": 0.83502
+            "rate": 0.83623
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "JMD",
-            "rate": 170.42
+            "rate": 168.84
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "JOD",
-            "rate": 0.76246
+            "rate": 0.75801
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "JPY",
-            "rate": 174.06
+            "rate": 173.14
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "KES",
-            "rate": 139.92
+            "rate": 138.96
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "KGS",
-            "rate": 94.1
+            "rate": 93.53
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "KHR",
-            "rate": 4385.14
+            "rate": 4361.85
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "KMF",
-            "rate": 493.19
+            "rate": 492.83
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "KPW",
-            "rate": 139.81
+            "rate": 138.99
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "KRW",
-            "rate": 1431.37
+            "rate": 1429.25
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "KWD",
-            "rate": 0.33485
+            "rate": 0.33269
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "KYD",
-            "rate": 0.90031
+            "rate": 0.89507
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "KZT",
-            "rate": 505.69
+            "rate": 490.72
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "LAK",
-            "rate": 24168
+            "rate": 24017
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "LBP",
-            "rate": 96463
+            "rate": 95950
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "LINK",
-            "rate": 0.15642
+            "rate": 0.13466
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "LKR",
-            "rate": 357.59
+            "rate": 356.2
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "LRD",
-            "rate": 174.1
+            "rate": 172.3
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "LSL",
-            "rate": 18.9273
+            "rate": 18.9901
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "LTC",
-            "rate": 0.027203
+            "rate": 0.025271
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "LYD",
-            "rate": 7.0049
+            "rate": 6.9908
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MAD",
-            "rate": 11.0203
+            "rate": 11.0301
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "MANA",
-            "rate": 22.567
+            "rate": 22.839
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MDL",
-            "rate": 20.034
+            "rate": 20.067
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MGA",
-            "rate": 4956.44
+            "rate": 4944.67
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MKD",
-            "rate": 61.499
+            "rate": 61.617
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MMK",
-            "rate": 2257.02
+            "rate": 2245.06
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MNT",
-            "rate": 3889.5
+            "rate": 3873.59
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "MOP",
-            "rate": 8.6826
+            "rate": 8.6371
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "MRU",
-            "rate": 43.894
+            "rate": 43.734
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MUR",
-            "rate": 50.511
+            "rate": 50.76
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "MVR",
-            "rate": 16.5686
+            "rate": 16.5083
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "MWK",
-            "rate": 1865.21
+            "rate": 1853.4
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MXN",
-            "rate": 21.341
+            "rate": 21.312
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "MYR",
-            "rate": 4.4904
+            "rate": 4.4487
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "MZN",
-            "rate": 68.498
+            "rate": 68.135
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "NAD",
-            "rate": 18.9008
+            "rate": 19.0024
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "NEAR",
-            "rate": 0.46981
+            "rate": 0.47361
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "NGN",
-            "rate": 1498.11
+            "rate": 1499.63
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "NIO",
-            "rate": 39.386
+            "rate": 39.156
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "NOK",
-            "rate": 10.7952
+            "rate": 10.6387
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "NPR",
-            "rate": 158.67
+            "rate": 158.88
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "NZD",
-            "rate": 2.0048
+            "rate": 1.9854
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "OMR",
-            "rate": 0.41349
+            "rate": 0.41108
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ONDO",
-            "rate": 5.3007
+            "rate": 6.7103
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "PAB",
-            "rate": 1.0769
+            "rate": 1.0691
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "PEN",
-            "rate": 3.7362
+            "rate": 3.7303
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "PGK",
-            "rate": 4.8864
+            "rate": 4.8425
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "PHP",
-            "rate": 68.95
+            "rate": 68.586
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "PKR",
-            "rate": 297.97
+            "rate": 296.09
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "PLN",
-            "rate": 4.467
+            "rate": 4.4299
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "POL",
-            "rate": 18.4896
+            "rate": 18.7021
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "PYG",
-            "rate": 6830
+            "rate": 6614
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "QAR",
-            "rate": 3.9144
+            "rate": 3.8916
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "RON",
-            "rate": 5.3514
+            "rate": 5.3497
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "RSD",
-            "rate": 117.81
+            "rate": 117.8
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "RUB",
-            "rate": 89.32
+            "rate": 87.88
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "RWF",
-            "rate": 1587.16
+            "rate": 1581.43
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "SAR",
-            "rate": 4.0327
+            "rate": 4.0092
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "SBD",
-            "rate": 8.7876
+            "rate": 8.7681
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "SCR",
-            "rate": 15.6318
+            "rate": 15.5592
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "SDG",
-            "rate": 646.07
+            "rate": 641.71
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "SEK",
-            "rate": 11.3103
+            "rate": 11.2339
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "SGD",
-            "rate": 1.3969
+            "rate": 1.3895
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "SHP",
-            "rate": 0.83502
+            "rate": 0.83661
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "SLE",
-            "rate": 25.577
+            "rate": 25.145
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "SNX",
-            "rate": 9.9964
+            "rate": 9.1279
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "SOL",
-            "rate": 0.019051
+            "rate": 0.017548
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "SOS",
-            "rate": 614.58
+            "rate": 610.21
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "SRD",
-            "rate": 40.38
+            "rate": 39.922
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "SSP",
-            "rate": 6527
+            "rate": 6474
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "STN",
-            "rate": 24.5
+            "rate": 24.507
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "SUI",
-            "rate": 1.95
+            "rate": 1.8196
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "SVC",
-            "rate": 9.4191
+            "rate": 9.3405
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "SYP",
-            "rate": 131.37
+            "rate": 130.52
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "SZL",
-            "rate": 18.9227
+            "rate": 18.9935
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "THB",
-            "rate": 36.576
+            "rate": 36.352
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "TJS",
-            "rate": 9.9693
+            "rate": 9.8911
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "TMT",
-            "rate": 3.7639
+            "rate": 3.7419
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "TND",
-            "rate": 3.3294
+            "rate": 3.3265
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "TOP",
-            "rate": 2.6474
+            "rate": 2.6349
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "TRY",
-            "rate": 55.094
+            "rate": 55.135
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "TTD",
-            "rate": 7.2595
+            "rate": 7.2322
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "TWD",
-            "rate": 35.583
+            "rate": 35.353
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "TZS",
-            "rate": 2895.54
+            "rate": 2992.74
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "UAH",
-            "rate": 48.753
+            "rate": 48.08
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "UGX",
-            "rate": 4664.4
+            "rate": 4631.22
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "UNI",
-            "rate": 0.28384
+            "rate": 0.23909
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "USD",
-            "rate": 1.0754
+            "rate": 1.0691
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "USDC",
-            "rate": 1.0756
+            "rate": 1.0694
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "USDT",
-            "rate": 1.0763
+            "rate": 1.0699
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "UYU",
-            "rate": 44.693
+            "rate": 44.233
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "UZS",
-            "rate": 13079
+            "rate": 12908
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "VES",
-            "rate": 1008.38
+            "rate": 1012.44
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "VND",
-            "rate": 28011
+            "rate": 27825
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "VUV",
-            "rate": 131.35
+            "rate": 130.94
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "WST",
-            "rate": 3.0451
+            "rate": 3.0294
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "XAF",
             "rate": 655.96
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "XAG",
-            "rate": 0.025049
+            "rate": 0.025534
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "XAU",
-            "rate": 0.0002913
+            "rate": 0.00029552
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "XCD",
-            "rate": 2.9399
+            "rate": 2.9131
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "XCG",
-            "rate": 1.9373
+            "rate": 1.9268
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "XDR",
-            "rate": 0.80683
+            "rate": 0.80494
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "XLM",
-            "rate": 9.0407
+            "rate": 9.0074
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "XOF",
             "rate": 655.96
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "XPD",
-            "rate": 0.0011873
+            "rate": 0.0011472
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "XPF",
-            "rate": 119.59
+            "rate": 119.37
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "XPT",
-            "rate": 0.00082329
+            "rate": 0.00078204
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "XRP",
-            "rate": 1.4073
+            "rate": 1.3244
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "XTZ",
-            "rate": 6.1271
+            "rate": 5.5085
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "YER",
-            "rate": 254.39
+            "rate": 252.73
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-26",
             "base": "EUR",
             "quote": "ZAR",
-            "rate": 18.885
+            "rate": 18.967
         },
         {
-            "date": "2026-12-14",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ZEC",
-            "rate": 0.0017082
+            "rate": 0.0013146
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-25",
             "base": "EUR",
             "quote": "ZMW",
-            "rate": 23.306
+            "rate": 24.231
         },
         {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "base": "EUR",
             "quote": "ZWG",
-            "rate": 28.484
+            "rate": 28.453
         }
     ]
 }
